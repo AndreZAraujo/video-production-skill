@@ -1,0 +1,11 @@
+{
+  "name": "video-production",
+  "owner": { "name": "AndreZAraujo", "url": "https://github.com/AndreZAraujo" },
+  "plugins": [
+    {
+      "name": "video-production",
+      "source": "./",
+      "description": "Produce a narrated explainer video for YouTube in 15 approval steps."
+    }
+  ]
+}

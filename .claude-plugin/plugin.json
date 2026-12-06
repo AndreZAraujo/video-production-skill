@@ -1,0 +1,10 @@
+{
+  "name": "video-production",
+  "version": "0.1.0",
+  "description": "Produce a narrated explainer video in 15 approval steps: cheapest decisions first, free voice for drafts, paid voice once, word-cued animation, sourced numbers, a 1440p upload master and A/B-ready packaging.",
+  "author": { "name": "AndreZAraujo", "url": "https://github.com/AndreZAraujo" },
+  "homepage": "https://github.com/AndreZAraujo/video-production-skill",
+  "repository": "https://github.com/AndreZAraujo/video-production-skill",
+  "license": "MIT",
+  "keywords": ["youtube", "video", "animation", "explainer", "narration", "captions", "skill"]
+}
