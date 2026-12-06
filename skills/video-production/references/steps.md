@@ -67,6 +67,15 @@ Each step lists what it locks, what to show, and the pitfalls seen in practice.
 - New characters come first, as character sheets with 3–4 options each, at the same scale as
   the existing cast. Measure heights and keep a size table; never scale by eye.
 - Frames are numbered by chapter (A1, A2…), so feedback can point at them.
+- **Design for the phone, then measure.** Most views are on phones; an upright phone shows a
+  16:9 frame at ~30 %. One idea per frame, big type, few words (about 25 at most), characters
+  large, no half-empty layouts. On a 720-px-tall frame: text 28 px minimum, headlines 36+, the
+  key number 56–110, the source line 18–19 and short enough to fit. Charts: 2–3 ticks, the
+  annotation on its mark in a band the data never reaches, never on the line.
+- **Before showing the frames, run the layout check** (`layout_check.mjs` + `layout_probe.js`
+  in the companion channel-identity skill) and fix every failure: text under the floor, cut
+  off, on top of data or of other text, or an empty area over 20 % of the safe area. Then look
+  at a phone-width (390 px) sheet of the frames yourself.
 
 ## 7. Animatic
 - **Locks:** the rhythm and the transitions.
@@ -97,6 +106,7 @@ Each step lists what it locks, what to show, and the pitfalls seen in practice.
 - Run `scripts/check_video.sh`: no still stretch of 2.5 s or more; black stretches only where
   intended; loudness on target.
 - Watch the hook and every chapter change at phone size.
+- Run the layout check again on the frames that changed since the storyboard.
 
 ## 11. Final voice
 - Ask before spending. Generate the locked script once, chapter by chapter.

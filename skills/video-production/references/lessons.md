@@ -32,6 +32,14 @@ From producing the first videos of an animated explainer channel with this proce
   and numbers; its own author notes it barely tells a creator's hits from their misses. Use
   such tools to look again, not as a grade, and never run downloaded code without reading it.
 
+## Storyboard
+
+- **Small type and empty space stopped a review.** 35 frames looked fine on a monitor and had
+  12–20 px text, labels on the chart lines and half-empty layouts; on an upright phone that text
+  was 4–6 px. A type scale in real pixels and an automatic layout check (size floor, overlaps,
+  text on data, largest empty rectangle) fixed all 35 in one pass. Check before showing, every
+  time, because new content brings the problem back.
+
 ## Research and data
 
 - **Recompute, then cross-check.** Re-downloading the price series at review time and
