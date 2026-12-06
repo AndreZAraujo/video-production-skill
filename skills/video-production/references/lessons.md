@@ -19,6 +19,19 @@ From producing the first videos of an animated explainer channel with this proce
   character, new sound rules) belong in the channel's decisions file, not only in the
   video's log.
 
+## Script
+
+- **A script that reads well can still leak viewers.** A retention pass on a script the user
+  was about to approve found 4 *and then* transitions out of 14, a promise of the video's
+  payoff that arrived only at 1:50, and a chapter change with no bridge. All were one-line
+  fixes once found.
+- **Summary words hide data.** "All three times" described the last three of four cycles;
+  the first one broke the pattern. "Almost nobody looks at this" had no source, and the point
+  was in fact widely discussed. Check every *all*, *always*, *nobody* against the table.
+- **Hook scoring scripts are word lists.** One popular hook scorer counts words like "you"
+  and numbers; its own author notes it barely tells a creator's hits from their misses. Use
+  such tools to look again, not as a grade, and never run downloaded code without reading it.
+
 ## Research and data
 
 - **Recompute, then cross-check.** Re-downloading the price series at review time and

@@ -23,7 +23,7 @@ explicativo narrado. Para o visual, o apresentador e o elenco do canal, veja a s
 | 1 | Tese e ângulo | 3–4 ângulos com gancho de exemplo e os dados |
 | 2 | Pesquisa | tabela de fatos, cada número com a fonte |
 | 3 | Estrutura | 2–3 planos de capítulos com tempos |
-| 4 | Roteiro | a narração, com o que aparece na tela em cada fala |
+| 4 | Roteiro | a narração, com o que aparece na tela em cada fala, e uma revisão de retenção em sugestões numeradas |
 | 5 | Voz de trabalho | a narração inteira numa voz grátis |
 | 6 | Storyboard | quadros numerados e personagens novos |
 | 7 | Animatic | os quadros no tempo da voz; opções de transição |

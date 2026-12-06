@@ -44,7 +44,7 @@ If the channel's look, host and cast aren't decided yet, do that first (the comp
 | 1 | Thesis and angle | the one sentence the video proves | 3–4 angles, each with a sample hook and its data source |
 | 2 | Research | which facts go in | a fact table: claim, number, source, date, confidence, checked in the original |
 | 3 | Structure | hook, chapters, climax, ending, transitions | 2–3 structures with timings |
-| 4 | Script | the narration text | the script with delivery marks, a translation if the user works in another language, and what's on screen per line |
+| 4 | Script | the narration text | the script with delivery marks, a translation if the user works in another language, and what's on screen per line; then a retention pass (hook, but/therefore, re-hooks, honest numbers, ending, AI tells) shown as numbered suggestions |
 | 5 | Working voice | the pacing | the full narration in a free voice, speed matched to the final voice |
 | 6 | Storyboard | one frame per beat of the script | numbered frames, approved one by one; new characters first |
 | 7 | Animatic | the rhythm and the transitions | the frames timed to the working voice; a reel of transition options |
