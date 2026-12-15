@@ -13,25 +13,60 @@ Each step lists what it locks, what to show, and the pitfalls seen in practice.
 - **Show:** 3–4 angles, each with a sample hook, the data that would back it and the risk.
 - A verdict of "maybe, and here's how we'll know" is allowed and often more honest than a
   forced yes or no.
+- **Write the yardstick:** 3–5 key points a viewer should be able to explain after watching,
+  plus one transfer question ("a friend says X; what would you tell them?"). The audience test
+  at step 7 grades the video against them.
+- **Consult the audience now (5 minutes, 3–5 people).** Each myth the video might correct, as
+  true/false with confidence from 1 to 5; "what do you think X means?" for each term you plan
+  to use. Keep their exact words. Only correct a myth that at least 2 of 5 believe. The
+  answers can arrive while steps 2–4 go on; mark where each myth would go.
 
 ## 2. Research
 - **Locks:** the fact table. Every row: the claim, the number, the source, its date, and how
   confident you are.
 - **Recompute what you can** from raw data (download the series, write the calculation, keep
   the script). Check quotes and statistics in the original document, not in an article about it.
-- When a source can't be reached by your tools, say so instead of citing it from memory.
+- When a source can't be reached by your tools, say so instead of citing it from memory, or
+  use an equivalent series from another provider and name it.
+- **Check third-party figures on the primary page, current edition.** A statistic that
+  "everyone quotes" can come from an older edition with a different window and be gone from
+  the source today. When you can, recompute it on your own data and use your number.
+- **Test rules fairly.** If the video tests a strategy (an exit rule, a timing method), give
+  it its real conditions (cash earning interest, not 0%) and record the honest counter-number
+  it wins on, so the verdict can say it.
 - Mark anything illustrative (a made-up queue, a drawn volume bar) as illustrative in the log.
 
 ## 3. Structure
 - **Locks:** hook, chapters with timings, climax, ending, and the transition between chapters.
 - **Show:** 2–3 structures (a trial, an investigation, a countdown…). The first minute decides
   most of the retention: the hook states the stakes in the first sentences.
+- **Size each chapter with its depth item.** A script that respects a number budget carries
+  fewer facts per minute, so the length has to come from depth: a worked example, a character
+  followed through real days, two cases side by side, a scale comparison, the longer history,
+  the honest counter-number. Give every chapter a word budget and the item that fills it, and
+  put the item in the fact table first. Without this, a first draft can come out a third short.
+- For a long video, plan a partial answer near minute 3 and the strongest evidence at about
+  60–70% of the runtime.
 
 ## 4. Script
 - **Locks:** the narration, word for word.
 - **Show:** the text with delivery marks (pauses, emphasis), what appears on screen for each
   line, and a translation if the user reviews in another language.
 - Write numbers the way the voice should say them, and keep a plain-text copy for later diffs.
+- **The cold open, in this order** (adapted from Paddy Galloway's intro sequence): the first
+  sentence says the title's claim as an event; one sentence on why it matters to the viewer
+  (by ~8 s); the belief the video tests, in the viewer's own voice (by ~15 s); the twist that
+  confirms the thumbnail (by ~25 s); the promise, with its proof on screen, blurred if needed
+  (by ~35 s). Then straight into the first story. No agenda list ("we'll look at A, B and C"),
+  and don't open on an object a newcomer may never have seen.
+- **Count the numbers the way the ear does.** Amounts, percentages, ratios, fractions and
+  years count every time they are said; repeats count again. Say a period once and then
+  "those years"; replace a second exact figure with a comparison ("almost as much"); keep the
+  exact figure on screen. A first draft with 56 spoken numbers came down to 36 this way with
+  no fact lost.
+- **Characters are facts too.** When a character acts through real events (sells on a given
+  day), trace what that action caused on every day shown and say it, even when it helps the
+  other side of the argument.
 - **Retention pass, before showing the script.** Run these checks and show what they found as
   numbered suggestions (current line, proposed line, which check, why), so the user can take
   some and not others:
@@ -77,11 +112,18 @@ Each step lists what it locks, what to show, and the pitfalls seen in practice.
   off, on top of data or of other text, or an empty area over 20 % of the safe area. Then look
   at a phone-width (390 px) sheet of the frames yourself.
 
-## 7. Animatic
-- **Locks:** the rhythm and the transitions.
+## 7. Animatic and audience test
+- **Locks:** the rhythm, the transitions, and whether newcomers can follow.
 - Time the storyboard frames to the working voice's word timestamps.
 - For transitions, render a reel of 10 or more options between real frames and let the user
   assign them by role: the default cut, the chapter change, the opening and ending, specials.
+- **Audience test, before any money is spent on the final voice.** 3–5 people from the
+  audience (not the team) watch the animatic once, on the device they normally use, without
+  pausing and without a transcript. Then: explain the video back unaided; answer the key-point
+  and transfer questions; the myth true/false again; and on a second viewing say "stop" at the
+  first moment they felt lost or bored. A key point passes when 4 of 5 explain it correctly;
+  rewrite any stretch two people flag. Never ask "was it clear?" (feeling clear and
+  understanding are different things); ask "did you like it?" last and separately.
 
 ## 8. Animation
 - **Show:** one chapter at a time. The first chapter usually takes the most rounds because the
@@ -148,4 +190,5 @@ Each step lists what it locks, what to show, and the pitfalls seen in practice.
   audience-retention chart, download) and find three things: the loss in the first 30
   seconds, the cliffs (single steep drops, matched to the line being said with the word
   timings), and the steady slide across the middle. Turn each cliff into a step 4 check for
-  the next script. (Approach from the `yt-retention` skill in jakeschincariol/youtube-agent-skill.)
+  the next script. Split the curve by new and returning viewers, and read rewatch spikes in an
+  explainer as possible confusion, together with the drop that follows them. (Approach from the `yt-retention` skill in jakeschincariol/youtube-agent-skill.)

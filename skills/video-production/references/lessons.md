@@ -32,6 +32,23 @@ From producing the first videos of an animated explainer channel with this proce
   and numbers; its own author notes it barely tells a creator's hits from their misses. Use
   such tools to look again, not as a grade, and never run downloaded code without reading it.
 
+- **"Hard to follow" was the numbers, not the sentences.** Lay viewers (the creator's family)
+  found the videos hard. The sentences were already easy (grade 4–5 readability); the load was
+  about 36 data numbers per 1,000 words, against 5–15 for well-known explainer channels, plus
+  everyday-sounding jargon and two metaphors on top of each other. Cutting numbers and terms,
+  one metaphor, and testing with real newcomers were the changes.
+- **The first cold open read like a table of contents.** It ended on three questions in a row
+  ("where…, whether…, and what happens…") and opened on a chart the viewer may never have seen.
+  Rewritten in the click → context → belief → twist → promise order, it mirrored the title in
+  the first sentence and put one promise on screen instead of three in the ear.
+- **A character's story can quietly mislead.** A panicked seller sold on the day before the
+  worst day of all; the draft let viewers assume he lost that day. Saying that he looked smart
+  on that day (and was still out when the rebound came) made the story honest and explained
+  why panic selling feels right.
+- **A number budget shortens scripts.** Written to 2–3 numbers per minute, a first draft came
+  out at 10 of 15 minutes. Depth items planned per chapter (worked examples, side-by-side
+  cases, scale comparisons) filled it with verified material, not padding.
+
 ## Storyboard
 
 - **Small type and empty space stopped a review.** 35 frames looked fine on a monitor and had
@@ -46,6 +63,9 @@ From producing the first videos of an animated explainer channel with this proce
   re-running the calculations caught nothing wrong, which is the point: it's cheap insurance.
 - **Some data sites need JavaScript** and return an empty page to scripts. Say so and use
   another independent source instead of skipping the check silently.
+- **A famous statistic was out of date.** A figure widely quoted from a bank's guide came from
+  an older edition; the current page no longer had it. Recomputing it on the video's own data
+  gave a slightly different number, which is the one the video used.
 
 ## Sound
 

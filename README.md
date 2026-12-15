@@ -20,13 +20,13 @@ explainer. For the channel's look, host and cast, see the companion skill
 | # | Step | You review |
 |---|------|------------|
 | 0 | Briefing | length, format, deadline |
-| 1 | Thesis and angle | 3–4 angles with a sample hook and their data |
+| 1 | Thesis and angle | 3–4 angles with a sample hook and their data; the key points; a short consult with people from the audience |
 | 2 | Research | a fact table, every number with its source |
 | 3 | Structure | 2–3 chapter plans with timings |
 | 4 | Script | the narration, with what's on screen per line, and a retention pass as numbered suggestions |
 | 5 | Working voice | the full narration in a free voice |
 | 6 | Storyboard | numbered frames and any new character |
-| 7 | Animatic | the frames timed to the voice; transition options |
+| 7 | Animatic and audience test | the frames timed to the voice; transition options; 3–5 newcomers watch it and explain it back |
 | 8 | Animation | one chapter at a time |
 | 9 | Sound and mix | the video with music and effects, about −14 LUFS |
 | 10 | Final review | data recomputed, readability, sync, no still stretches |

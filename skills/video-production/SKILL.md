@@ -18,6 +18,12 @@ If the channel's look, host and cast aren't decided yet, do that first (the comp
 
 - **One approval per step.** Show the work, recommend one option with the reason, and say how
   to answer (`approved`, a letter, or what to change). Record the answer before moving on.
+- **Write for the newcomer.** Most viewers of any video are new to the channel and to the
+  topic. Easy sentences are not enough: cap the numbers the narration carries (about 2–3 per
+  minute, at most one in the first 30 seconds, one per sentence), keep the jargon to two or
+  three terms shown before they are named, and use one metaphor for the whole video. What
+  leaves the narration goes on screen and into the sources. Then test it on real people from
+  the audience (step 7); a model answering as a newcomer is far too optimistic.
 - **Every number has a source.** Recompute what you can from raw data; check the rest in the
   original document. No number goes on screen or in the script without a source line, and
   nothing is invented to fill a gap.
@@ -41,13 +47,13 @@ If the channel's look, host and cast aren't decided yet, do that first (the comp
 | # | Step | Decides | Show |
 |---|------|---------|------|
 | 0 | Briefing | length, format, deadline, where it's used | a short confirmation |
-| 1 | Thesis and angle | the one sentence the video proves | 3–4 angles, each with a sample hook and its data source |
+| 1 | Thesis and angle | the one sentence the video proves | 3–4 angles, each with a sample hook and its data source; 3–5 key points the viewer should be able to explain; a 5-minute consult with 3–5 people from the audience |
 | 2 | Research | which facts go in | a fact table: claim, number, source, date, confidence, checked in the original |
 | 3 | Structure | hook, chapters, climax, ending, transitions | 2–3 structures with timings |
 | 4 | Script | the narration text | the script with delivery marks, a translation if the user works in another language, and what's on screen per line; then a retention pass (hook, but/therefore, re-hooks, honest numbers, ending, AI tells) shown as numbered suggestions |
 | 5 | Working voice | the pacing | the full narration in a free voice, speed matched to the final voice |
 | 6 | Storyboard | one frame per beat of the script | numbered frames, approved one by one; new characters first |
-| 7 | Animatic | the rhythm and the transitions | the frames timed to the working voice; a reel of transition options |
+| 7 | Animatic and audience test | the rhythm, the transitions, and whether newcomers follow | the frames timed to the working voice; a reel of transition options; 3–5 people from the audience watch it once and explain it back |
 | 8 | Animation | — | chapter by chapter, each approved before the next |
 | 9 | Sound and mix | music, effects, levels | the full video with sound, at about −14 LUFS |
 | 10 | Final review | — | a checklist: data recomputed, readability, sync, levels, no stills |
