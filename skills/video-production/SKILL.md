@@ -5,6 +5,13 @@ description: Produce a narrated explainer video for YouTube (especially animated
 
 # Video production
 
+## Editorial sprint mode
+
+When the creator delegates editorial decisions, keep all 15 checks but batch approvals at the promise, rough cut and final master. This overrides per-step pauses only in delegated mode. Never infer permission for spending or publication. At briefing rank three topics by viewer stakes, verifiable evidence, freshness at release and production time. Record a fallback evergreen angle and an expiry date for every news hook. Derive runtime from a timed read. Remove padding.
+
+Before storyboarding, test the opening minute and final payoff with scratch audio. At release record test variants and the traffic mix. At 48 hours inspect the first sustained loss, at seven days compare similar sources and ages, at 28 days record subscribers per thousand views and watch hours per production hour. Keep missing data unknown. Use Studio's watch-time result for native tests and allow inconclusive outcomes.
+
+
 Take one video from idea to scheduled upload in 15 steps. Each step locks one decision,
 from the cheapest to the most expensive, and nothing moves on without the user's explicit
 approval. Changing a sentence in the script costs nothing; changing it after the paid voice
